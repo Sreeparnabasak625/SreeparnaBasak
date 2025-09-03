@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mood Guru</title>
+
+    <!-- bootstrap css -->
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+     <!-- bootstrap js -->
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+      
+    <link rel="stylesheet" href="style.css">
+
+
+</head>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Lora:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet"
+ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="contact.css">
+
+<body>
+
+  <!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light bg-light">
+  <div class="container-fluid">
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarTogglerDemo01" aria-controls="navbarTogglerDemo01" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarTogglerDemo01">
+      <a class="title" href="#">Mood Guru</a>
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#" >Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#general">Genre</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#mood" tabindex="-1" aria-disabled="true">Mood</a>
+        </li>
+         <li class="nav-item">
+          <a class="nav-link" href="#about">About Us</a>
+        </li>
+         <li class="nav-item">
+          <a class="nav-link" href="#contact">Contact</a>
+        </li>
+      </ul>
+      <form class="d-flex">
+        <input class="form-control me-2" type="search" placeholder="Find Your Book" aria-label="Search">
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+<!--  NAVBAR ENDS -->
+
+
+  <div class="Welcome">
+   <h2>Hello Dear Book-lover,
+             Welcome to this <a href="#" class="page">Page </a>
+ </h2>
+  </div>
+  
+  
+  <div class ='image-section'>
+  <img src="READER-illustration-removebg-preview.png" alt="Books illustration">
+   <!-- bubbles (text) -->
+    <div class="left-bubbles">
+      <div class="bubble bubble1">Discover your unique reading taste with Mood Guru!</div>
+   <div class="bubble bubble2">Personalized recommendations just for you..</div>
+    </div>
+   <div class="right-bubbles">
+   <div class="bubble bubble3">Track your mood and explore matching genres</div>
+   <div class="bubble bubble4">Grow your book collection effortlessly</div>
+   </div>
+   
+  </div>
+
+  <!-- GENRE  -->
+
+  <section id="general">
+  <div class="container">
+  <h2 class="section-title">Explore by Genre</h2>
+  <p class="section-description">Discover books that match your taste.Choose your favourite genre below:</p>
+
+  <div class="row genre-cards">
+  <div class ="col-md-3">
+    <div class="card">
+      <img src="fiction.jpg" class="card-img-top" alt="Fiction">
+      <div class="card-body">
+        <h5 class="card-title">Fiction</h5>
+      </div>
+
+    </div>
+  </div>
+
+  <div class ="col-md-3">
+    <div class="card">
+      <img src="romance.jpg" class="card-img-top" alt="Romance">
+      <div class="card-body">
+        <h5 class="card-title">Romance</h5>
+      </div>
+
+    </div>
+  </div>
+
+<div class ="col-md-3">
+    <div class="card">
+      <img src="thriller.jpg" class="card-img-top" alt="Thriller">
+      <div class="card-body">
+        <h5 class="card-title">Thriller</h5>
+      </div>
+
+    </div>
+  </div>
+
+  <div class ="col-md-3">
+    <div class="card">
+      <img src="selfhelp.jpg" class="card-img-top" alt="Self-Help">
+      <div class="card-body">
+        <h5 class="card-title">Self-Help</h5>
+      </div>
+    </div>
+  </div>
+ </div>
+ <!--PLACEHOLDER FOR USER SELECTION-->
+ <div class="genre-select">
+  <label for="genreDropdown">Select your genre:</label>
+  <select id="genreDropdown">
+    <option value="">--Select Genre--</option>
+    <option value="">Fiction</option>
+    <option value="">Romance</option>
+    <option value="">Thriller</option>
+    <option value="">Self-Help</option>
+  </select>
+  <input type="text" id="genreInput" placeholder="Or type your genre">
+  <!-- NEED JS -->
+  <button type="button">Submit</button>
+ </div>
+ <!-- NEED JS -->
+  <div id="bookResults" style="margin-top: 30px;">
+
+    <!-- AFTER JS IS USED , WILL SHOW -->
+<p style="color: grey;">Here the books for the selected genre will appear.</p>
+
+  </div>
+  </div>
+  </section>
+<!-- MOOD -->
+  <section id="mood" class="mood-section">
+    <div class="mood-header">
+   <h2 class="mood-title">Choose Your Mood</h2>
+   <p class="mood-subtitle">Let your vibe decide what comes next</p>
+   <div class="divider"></div>
+    </div>
+
+  <!-- carousel PLACEHOLDER -->
+   <div class="container my-4">
+   <div id="moodCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="2000">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="happy.jpg"class="d-block w-100"alt="Happy Mood">
+      </div>
+       <div class="carousel-item">
+        <img src="sad.jpg"class="d-block w-100"alt="Sad Mood">
+    </div>
+     <div class="carousel-item">
+        <img src="chill.jpg"class="d-block w-100"alt="Chill Mood">
+   </div>
+   </div>
+   </div>
+   </div>
+
+   <!-- MOOD ICONS -->
+<div class="mood-icons">
+  <i class="fa-regular fa-face-smile fa-2x" title="Happy"></i>
+  <i class="fa-regular fa-face-frown fa-2x" title="Sad"></i>
+  <i class="fa-regular fa-face-grin-hearts fa-2x" title="Romantic"></i>
+  <i class="fa-solid fa-music fa-2x" title="Party"></i>
+  <i class="fa-solid fa-mug-hot fa-2x" title="Chill"></i>
+</div>
+
+<form>
+  <div class="mb-3">
+    <label for="moodInput" class="form-label">Enter your mood</label>
+    <input type="text" id="moodInput" class="form-control" placeholder="Happy,Sad,Excited....">
+  </div>
+  <button type="submit" class="btn btn-success w-100">Find my Book</button>
+</form>
+</div>
+  </section>
+    
+ <section id="about" class="py-5 bg-light">
+  <div class="container">
+    <h2 class="text-container mb-4">About</h2>
+    <div class="about-box"><p class="lead text-center">This webpage is created to bring you a refreshing way of exploring your moods and thoughts.
+         It's not just about choosing a mood-it's about discovering insights,learning something new, and enjoying little sparks of positivity along the way.
+         Our goal is to help you develop your taste,expand your knowledge, and connect with ideas that inspire.
+    </p>
+    </div>
+  </div>
+  </section>
+
+  <hr class="section-divider">
+  
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <p>Let's connect through these platforms.</p>
+    <div class="social-icons">
+   <a href="#"><i class="fab fa-facebook-f"></i></a>
+   <a href="#"><i class="fab fa-twitter"></i></a>
+   <a href="#"><i class="fab fa-instagram"></i></a>
+   <a href="#"><i class="fab fa-linkedin-in"></i></a>
+    </div>
+    <p class="copyright"> ©2025 MoodGuru.All Rights Reserved. </p>
+
+  </section>
+
+
+</body>
+</html>
